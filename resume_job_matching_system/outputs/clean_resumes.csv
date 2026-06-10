@@ -1,0 +1,31 @@
+﻿resume_id,name,education,years,city,raw_text
+R001,张同学,本科,1,杭州,求职方向 数据分析实习生 技能 Python SQL Excel 数据可视化 项目 电商销售分析 使用 pandas 清洗数据并制作报表
+R002,王同学,本科,2,北京,大数据开发方向 熟悉 Java Python SQL Spark 了解 Hadoop HDFS Hive 有离线数仓课程项目经验
+R003,李同学,硕士,0,上海,机器学习算法实习 掌握 Python sklearn numpy pandas 做过分类模型 回归模型 特征工程
+R004,赵同学,大专,1,广州,前端开发 HTML CSS JavaScript Vue 小程序页面开发 了解接口联调
+R005,陈同学,本科,3,深圳,后端开发 Java SpringBoot MySQL Redis 熟悉 RESTful API 有校园系统开发经验
+R006,刘同学,本科,1,成都,数据分析 Python SQL Tableau Excel 熟悉用户画像 指标体系 A B 测试
+R007,周同学,本科,0,武汉,自然语言处理方向 Python jieba gensim Word2Vec TF-IDF 文本分类和相似度计算
+R008,黄同学,本科,2,杭州,大数据与AI Python Hadoop Spark Hive SQL 做过招聘岗位推荐和简历匹配项目
+R009,孙同学,本科,1,南京,数据仓库方向 熟悉 SQL Hive Spark 了解维度建模 ETL 数据质量监控
+R010,吴同学,硕士,1,北京,算法工程 Python PyTorch 机器学习 深度学习 做过图像分类和模型评估
+R011,郑同学,本科,0,上海,BI分析方向 Excel SQL PowerBI Tableau 熟悉经营分析 报表制作和可视化看板
+R012,冯同学,大专,2,广州,软件测试 熟悉 Python Selenium pytest JMeter 了解接口测试 自动化测试
+R013,马同学,本科,1,深圳,产品经理助理 Axure 墨刀 SQL 数据分析 做过需求分析 竞品分析和原型设计
+R014,朱同学,本科,2,成都,运维开发方向 Linux Docker Kubernetes Python Shell 了解监控告警和自动化部署
+R015,胡同学,本科,1,武汉,Java后端 Java SpringBoot MySQL Redis RabbitMQ 熟悉微服务基础
+R016,林同学,本科,0,杭州,NLP方向 Python jieba Transformers BERT 文本分类 了解向量检索和推荐系统
+R017,何同学,硕士,2,北京,数据挖掘 Python pandas numpy scikit-learn XGBoost 做过用户流失预测项目
+R018,郭同学,本科,1,上海,前端工程 Vue React TypeScript JavaScript CSS 做过后台管理系统
+R019,罗同学,本科,3,深圳,大数据平台开发 Scala Spark Flink Kafka Hadoop Hive 参与实时数据处理项目
+R020,高同学,本科,0,南京,数据分析新人 Python Excel SQL 做过校园消费数据分析 了解统计分析
+R021,梁同学,大专,1,成都,UI与前端基础 HTML CSS JavaScript Figma 做过活动页和移动端页面
+R022,唐同学,本科,2,杭州,推荐系统方向 Python Word2Vec TF-IDF 协同过滤 向量召回 做过电影推荐项目
+R023,谢同学,硕士,1,武汉,计算机视觉 Python OpenCV PyTorch 深度学习 做过目标检测课程项目
+R024,宋同学,本科,2,北京,数据治理 SQL Python Hive 数据质量 元数据管理 熟悉数据标准和指标口径
+R025,邓同学,本科,1,广州,云计算与运维 Linux Docker Shell Nginx 了解 CI CD 和服务器部署
+R026,邱同学,本科,0,上海,产品运营 Excel SQL 数据分析 用户增长 做过活动复盘和用户调研
+R027,许同学,本科,1,深圳,Python后端 Python FastAPI MySQL Redis 了解爬虫 接口开发和部署
+R028,韩同学,本科,2,杭州,数据科学 Python pandas sklearn 机器学习 特征工程 可视化 做过销量预测
+R029,曹同学,本科,0,成都,测试开发 Python pytest Selenium SQL 做过接口自动化测试脚本
+R030,潘同学,硕士,2,南京,大模型应用方向 Python LangChain Prompt RAG 向量数据库 做过智能问答原型

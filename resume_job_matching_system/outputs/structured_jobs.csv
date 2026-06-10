@@ -1,0 +1,19 @@
+﻿job_id,job_name,education_req,years_req,city,raw_text,required_skills,education_req_level
+J001,数据分析实习生,本科,0,杭州,岗位要求 Python SQL Excel 数据分析 数据可视化 负责业务数据清洗 报表和指标分析,Python|Excel|数据可视化|数据分析|数据清洗|指标体系|SQL,2
+J002,大数据开发实习生,本科,1,北京,要求熟悉 Hadoop HDFS Hive Spark SQL Java Python 参与离线数仓和数据处理任务,Python|Hadoop|Spark|HDFS|Hive|Java|SQL|数据仓库,2
+J003,机器学习算法实习生,本科,0,上海,要求 Python scikit-learn numpy pandas 特征工程 分类 回归 模型评估,scikit-learn|Python|pandas|numpy|特征工程|模型评估|分类模型|回归模型,2
+J004,前端开发实习生,大专,0,广州,要求 HTML CSS JavaScript Vue 负责页面开发和接口联调,JavaScript|HTML|CSS|Vue,1
+J005,Java后端开发实习生,本科,1,深圳,要求 Java SpringBoot MySQL Redis 熟悉后端接口开发,SpringBoot|MySQL|Redis|Java,2
+J006,NLP算法实习生,本科,0,杭州,要求 Python jieba gensim TF-IDF Word2Vec 文本相似度 NLP 项目经验,Word2Vec|Python|gensim|TF-IDF|jieba|文本相似度|NLP,2
+J007,BI数据分析师助理,本科,0,上海,要求 SQL Excel PowerBI Tableau 数据可视化 负责经营分析和看板搭建,Tableau|PowerBI|Excel|数据可视化|SQL,2
+J008,软件测试实习生,大专,0,广州,要求 Python Selenium pytest JMeter SQL 负责功能测试 接口测试和自动化测试,Selenium|Python|pytest|JMeter|自动化测试|接口测试|SQL,1
+J009,产品经理助理,本科,0,深圳,要求 Axure 墨刀 SQL 数据分析 需求分析 竞品分析 负责原型和需求文档,Axure|数据分析|需求分析|竞品分析|SQL|墨刀,2
+J010,运维开发实习生,大专,1,成都,要求 Linux Docker Kubernetes Shell Python Nginx 负责自动化部署和监控,Kubernetes|Python|Docker|Linux|Shell|Nginx,1
+J011,数据仓库实习生,本科,1,南京,要求 SQL Hive Spark ETL 维度建模 数据质量 参与数据仓库建设,Spark|Hive|数据仓库|维度建模|数据质量|SQL|ETL,2
+J012,推荐算法实习生,本科,1,杭州,要求 Python Word2Vec TF-IDF 推荐系统 协同过滤 向量召回 负责推荐策略实验,Word2Vec|Python|TF-IDF|推荐系统|协同过滤|向量召回,2
+J013,计算机视觉实习生,硕士,0,武汉,要求 Python PyTorch OpenCV 深度学习 目标检测 图像分类 参与视觉模型训练,PyTorch|Python|OpenCV|深度学习|目标检测|图像分类|分类模型,3
+J014,数据治理实习生,本科,1,北京,要求 SQL Python Hive 数据治理 元数据管理 数据质量 指标体系,Python|元数据管理|指标体系|Hive|数据质量|数据治理|SQL,2
+J015,Python后端实习生,本科,0,深圳,要求 Python FastAPI MySQL Redis 爬虫 RESTful API 负责接口开发,FastAPI|RESTful API|Python|MySQL|Redis|爬虫,2
+J016,用户增长运营实习生,本科,0,上海,要求 Excel SQL 数据分析 用户增长 活动复盘 用户调研 支持运营策略,Excel|数据分析|用户增长|活动复盘|用户调研|SQL,2
+J017,大模型应用实习生,本科,0,南京,要求 Python LangChain Prompt RAG 向量数据库 大模型应用 负责智能问答原型,LangChain|Python|Prompt|向量数据库|大模型应用|RAG,2
+J018,实时计算开发实习生,本科,1,深圳,要求 Spark Flink Kafka Scala Hadoop Hive 参与实时数据链路开发,Hadoop|Spark|Flink|Kafka|Scala|Hive,2

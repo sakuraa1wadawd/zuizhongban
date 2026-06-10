@@ -1,0 +1,12 @@
+{
+  "resume_count": 30,
+  "job_count": 18,
+  "match_count": 540,
+  "avg_score": 34.6,
+  "max_score": 91.38,
+  "innovation_outputs": [
+    "skill_gap_summary.csv",
+    "job_competitiveness.csv",
+    "resume_growth_plan.csv"
+  ]
+}
